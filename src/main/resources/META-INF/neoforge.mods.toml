@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="mythicgear"
+version="1.0.0"
+displayName="Mythic Gear: Runic Prism"
+description='''9 новых руд, луки, щиты, паксели и броня с эффектами.'''
+[[dependencies.mythicgear]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.mythicgear]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"
